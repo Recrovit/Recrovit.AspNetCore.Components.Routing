@@ -429,6 +429,7 @@ FodyWeavers.xsd
 
 **/AGENTS.md*
 /.codex-logs
+/.agents/rgf-docs/guidelines.md
 
 **/appsettings.*.json
 src/Directory.Build.targets
