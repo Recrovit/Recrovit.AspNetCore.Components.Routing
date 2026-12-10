@@ -1,18 +1,18 @@
-# Release History
+# Changelog
 
-This file contains the release history for `Recrovit.AspNetCore.Components.Routing`.
+Release notes for `Recrovit.AspNetCore.Components.Routing`.
 
-## [Unreleased]
+## [10.1.0] - Unreleased
 
-### Features Added
+### Added
 
-- Configure the route mode and layout of an existing page type from application startup.
+- Configure the render mode and optional layout for all routes on a page type at startup, including pages from component libraries. The default resolver gives this configuration precedence over the page's route attribute.
 
-### Bugs Fixed
+### Fixed
 
-- Resolve routes when a trailing optional parameter is omitted.
+- Route-mode lookup now recognizes paths that omit one or more trailing optional parameters. For example, `/reports/{id?}` resolves the page's mode for `/reports` as well as `/reports/42`. A matching template that needs no omitted parameters takes precedence.
 
-## [10.0.0] - 2026-04-22
+## [10.0.0] - 2026-04-24
 
 - Initial release
   - Published the first stable package version on the `main` branch.
